@@ -1,5 +1,6 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React from 'react';
+import { Link } from 'react-router';
 import { useTheme } from '../ThemeContext';
 import './Navbar.css';
 
@@ -10,9 +11,9 @@ const Navbar: React.FC = () => {
       <div></div>
       <div className="navbar-logo">ToDo App</div>
       <ul className="navbar-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Tasks</a></li>
-        <li><a href="#">About</a></li>
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/about">About</Link></li>
+        <li><Link to="/statistics">Statistics</Link></li>
         <li className="navbar-theme-toggle">
             
         <button onClick={toggleTheme} className={darkMode ? 'active' : ''}>Dark</button>
