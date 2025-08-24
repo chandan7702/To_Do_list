@@ -1,0 +1,19 @@
+.todo-list {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6c757d;
+  font-style: italic;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 18px;
+}
