@@ -24,4 +24,10 @@ const App: React.FC = () => (
   </BrowserRouter>
 );
 
+const myHeaders = new Headers();
+myHeaders.append("Authorization", "admin123");
+myHeaders.append("Proxy-Authorization", "admin123");
+myHeaders.append("Content-Type", "application/json");
+
+
 export default App;
